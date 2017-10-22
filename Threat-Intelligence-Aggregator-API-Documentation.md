@@ -1,4 +1,4 @@
-Threat Intelligence Aggregator (TIA) currently collects intelligence on virus detection names. The following vendors are supported:
+Threat Intelligence Aggregator (TIA) is currently a web API search engine for virus detection names. The goal of the API is to provide context for the detection name such as the URL for the vendor encyclopedia write-up or the first time TIA saw the detection name. Detection names from the following vendors are supported:
 
 •	Avira
 
@@ -31,7 +31,7 @@ Query string example:
 Pass the API key as part of the query string  curl example:
 
     curl https://threatintelligenceaggregator.org/api/v1/sophos/?name=Troj/Zbot-LRN&ApiKey=0123456789ABCD
-Pass the API Key as a header curl example:
+Pass the API Key in header curl example:
 
     curl -H "ApiKey: 0123456789ABC" https://threatintelligenceaggregator.org/api/v1/sophos/?name=Troj/Zbot-LRN
 Result example from query:
