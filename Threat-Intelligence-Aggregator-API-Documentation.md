@@ -1,4 +1,4 @@
-Threat Intelligence Aggregator (TIA) is currently a web API search engine for virus detection names. The goal of the API is to provide context for the detection name such as the URL for the vendor encyclopedia write-up or the first time TIA saw the detection name. Detection names from the following vendors are supported:
+Threat Intelligence Aggregator (TIA) is currently a web API search engine for virus detection names. The goal of the API is to provide context for the queried item such as the URL for the vendor encyclopedia write-up or the first time TIA saw the detection name. Detection names from the following vendors are supported:
 
 •	Avira
 
