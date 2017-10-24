@@ -43,8 +43,8 @@ Result example from query:
 
 If you provide an invalid API key you will received a 401 error:
 
-'HTTP/1.1 401 Unauthorized
-<Error><Message>Authorization has been denied for this request.</Message></Error>'
+`HTTP/1.1 401 Unauthorized
+<Error><Message>Authorization has been denied for this request.</Message></Error>`
 
 If you  go over API threshold limit of 48 a minute you will receive a 402 error:
 
